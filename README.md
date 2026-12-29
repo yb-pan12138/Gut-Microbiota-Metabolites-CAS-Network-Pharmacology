@@ -71,4 +71,4 @@ All figures and tables in the associated manuscript are original to the present 
 
 ## Citation
 
-Citation information will be updated after publication of the associated JoVE article.
+Li CH, Huang HQ, Chen XY, Chen XD, Xiao N, Yang YT, Shen XJ, Pan Y, Zhang L. A Network Pharmacology-Based Computational Workflow for Investigating Gut Microbiota Metabolites Associated with Coronary Atherosclerosis. *Journal of Visualized Experiments (JoVE)*. Published November 3, 2026. DOI: [10.3791/74257](https://doi.org/10.3791/74257). PMID: [42980215](https://pubmed.ncbi.nlm.nih.gov/42980215/).
